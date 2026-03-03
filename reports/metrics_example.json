@@ -1,0 +1,5 @@
+{
+  "precision": 0.93,
+  "recall": 0.86,
+  "latency_p95_ms": 280
+}

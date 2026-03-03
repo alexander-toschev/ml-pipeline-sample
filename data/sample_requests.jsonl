@@ -1,0 +1,2 @@
+{"text":"Please review this transaction: refund looks suspicious.","lang":"EN","user_id_hash":"b3daa77a62c2b210","timestamp":"2026-03-02T10:15:00Z","amount":42.5,"currency":"CHF","store_id":"store_001"}
+{"text":"Проверьте операцию: возврат по дорогому товару.","lang":"RU","user_id_hash":"3e2a59ce7dd43aa4","timestamp":"2026-03-02T10:16:30Z","amount":399.99,"currency":"EUR","store_id":"store_014"}
